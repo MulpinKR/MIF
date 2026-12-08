@@ -1,0 +1,10 @@
+# Rust build artifacts
+/compositor/target/
+
+# Local / editor
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+.idea/

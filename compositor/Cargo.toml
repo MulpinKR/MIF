@@ -1,0 +1,21 @@
+[package]
+name = "metro-compositor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tracing-subscriber = { version = "0.3.16", features = ["env-filter"] }
+bitflags = "2.2.1"
+serde_json = "1"
+tracing = "0.1"
+
+# Smithay берём из git на коммите, с которым собран smallvil (API меняется между релизами).
+[dependencies.smithay]
+git = "https://github.com/Smithay/smithay.git"
+rev = "46643d204d61eef18bfb17faa814559af70504ed"
+default-features = false
+features = [
+    "backend_winit",
+    "wayland_frontend",
+    "desktop",
+]

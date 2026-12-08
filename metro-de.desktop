@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Metro DE
+Comment=Windows 8.1-style desktop environment for Linux (nested Wayland compositor)
+Exec=metro-de
+TryExec=metro-de
+Type=Application
+Categories=System;DesktopSettings;
+Keywords=windows;metro;wayland;compositor;
+DesktopNames=MetroDE
